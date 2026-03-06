@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 public class ApiService
 {
-    private const string BaseUrl = "https://app-sato-vietnam-001.azurewebsites.net/api/";
+    private const string BaseUrl = "http://localhost:5000/api";
     private readonly HttpClient _httpClient = new HttpClient();
 
     // ========== CORE HANDLERS ==========
